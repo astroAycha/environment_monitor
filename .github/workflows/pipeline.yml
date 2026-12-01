@@ -2,8 +2,8 @@ name: Run pipeline
 
 on:
   schedule:
-    # Runs at 06:00 UTC on the 1st and 15th of every month
-    - cron: "0 6 1,15 * *"
+    # Runs at 14:37 UTC on the 1st and 15th of every month
+    - cron: "37 14 1,15 * *"  
   workflow_dispatch:
     # Allows a manual run from the GitHub Actions UI
     inputs:
